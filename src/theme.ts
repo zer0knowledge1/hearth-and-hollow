@@ -1,0 +1,30 @@
+export const COLORS = {
+  bg: '#0D0B0E',
+  surface: '#17131A',
+  surfaceElevated: '#221C27',
+  surfaceCard: '#1C1721',
+  border: '#342A3D',
+  borderGold: '#9A783F',
+  gold: '#E2B866',
+  goldMuted: '#A8894D',
+  ember: '#EA580C',
+  crimson: '#DC2626',
+  crimsonDark: '#5B141A',
+  emerald: '#10B981',
+  cyan: '#38BDF8',
+  violet: '#A855F7',
+  text: '#F5EFE6',
+  textMuted: '#A69AA8',
+  textDim: '#716675',
+};
+
+export const TERRAIN_COLORS = {
+  moor: '#232026',
+  soil: '#33261E',
+  stone: '#3D3B44',
+  marsh: '#1E2D28',
+  water: '#13273A',
+  forest: '#1C2E20',
+  iron_vein: '#38303B',
+  ruin: '#473D39',
+} as const;
